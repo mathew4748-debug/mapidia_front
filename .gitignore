@@ -16,3 +16,11 @@ dist/
 # Editor
 .vscode/
 *.ait
+
+# 설정 파일과 public 폴더는 저장소에 올리지 않음
+apps-in-toss.config.ts
+eslint.config.js
+vite.config.ts
+tsconfig*.json
+.env.example
+public/
